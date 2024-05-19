@@ -8,6 +8,16 @@
 
 [Big Query data Cleaning](https://console.cloud.google.com/bigquery?ws=!1m4!1m3!3m2!1stara-j432!2sCapstone_proj)
 
+Tableau | [Creating Visuals with Tableau](https://public.tableau.com/app/profile/tara.jacobs6035/vizzes)
+
+Sheets | [Cleaning NULL Values , creating data tables](https://docs.google.com/spreadsheets/d/1NjLQrNJZOR_dTdpdu39OpJdioDbSbEiWdp0tJfxfnDs/edit#gid=0)
+
+R studio | [Organizing and cleaning data to create a visual code](https://docs.google.com/document/d/1vK3FutdeK1ffyKDGY7ndn6IK2Hi467QE9_S978A1pAU/edit)
+
+SQL SSMS | [Transform, clean and manipulate Data](https://docs.google.com/document/d/1T9_hqjxoUwP-yaSmFcMZcUD4L5avxnm_hjNxoEFNzdo/edit)
+
+Linkedin | [Survey Poll](https://www.linkedin.com/feed/update/urn:li:activity:7195152237919100928/)
+
 
 <img width="946" alt="image" src="https://github.com/Tara10523/couresera.github.io/assets/54953888/027e6041-0717-4d69-843f-76a93c6160ef">
 <img width="949" alt="image" src="https://github.com/Tara10523/couresera.github.io/assets/54953888/41ffca7f-5c3e-42b2-bbf0-9c857ac81c16">
