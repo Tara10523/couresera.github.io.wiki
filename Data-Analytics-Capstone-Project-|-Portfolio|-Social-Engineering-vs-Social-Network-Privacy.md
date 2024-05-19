@@ -4,6 +4,7 @@
 <img width="812" alt="Screenshot 2024-05-18 213137" src="https://github.com/Tara10523/couresera.github.io/assets/54953888/86f2ee28-8b9e-49fd-88c3-4064159c60da">
 
 <img width="680" alt="Screenshot 2024-05-19 090932" src="https://github.com/Tara10523/couresera.github.io/assets/54953888/773a416f-5abe-4aa3-8ee0-fd5bd1366e37">
+<img width="946" alt="image" src="https://github.com/Tara10523/couresera.github.io/assets/54953888/027e6041-0717-4d69-843f-76a93c6160ef">
 
 
 [Big Query data Cleaning](https://console.cloud.google.com/bigquery?ws=!1m4!1m3!3m2!1stara-j432!2sCapstone_proj)
@@ -19,7 +20,6 @@ SQL SSMS | [Transform, clean and manipulate Data](https://docs.google.com/docume
 Linkedin | [Survey Poll](https://www.linkedin.com/feed/update/urn:li:activity:7195152237919100928/)
 
 
-<img width="946" alt="image" src="https://github.com/Tara10523/couresera.github.io/assets/54953888/027e6041-0717-4d69-843f-76a93c6160ef">
 <img width="949" alt="image" src="https://github.com/Tara10523/couresera.github.io/assets/54953888/41ffca7f-5c3e-42b2-bbf0-9c857ac81c16">
 <img width="950" alt="image" src="https://github.com/Tara10523/couresera.github.io/assets/54953888/6d476522-6300-4b34-9f76-31459a3d866e">
 <img width="947" alt="image" src="https://github.com/Tara10523/couresera.github.io/assets/54953888/2cae2c1c-6e85-43f2-9cab-a77a75d4b641">
