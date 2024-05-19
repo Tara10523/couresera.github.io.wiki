@@ -7,7 +7,7 @@
 <img width="946" alt="image" src="https://github.com/Tara10523/couresera.github.io/assets/54953888/027e6041-0717-4d69-843f-76a93c6160ef">
 
 
-[Big Query data Cleaning](https://console.cloud.google.com/bigquery?ws=!1m4!1m3!3m2!1stara-j432!2sCapstone_proj)
+BigQuery | [Big Query data Cleaning](https://console.cloud.google.com/bigquery?ws=!1m4!1m3!3m2!1stara-j432!2sCapstone_proj)
 
 Tableau | [Creating Visuals with Tableau](https://public.tableau.com/app/profile/tara.jacobs6035/vizzes)
 
