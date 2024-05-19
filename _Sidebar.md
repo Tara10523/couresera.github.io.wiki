@@ -11,3 +11,6 @@ R studio | [Organizing and cleaning data to create a visual code](https://docs.g
 SQL SSMS | [Transform, clean and manipulate Data](https://docs.google.com/document/d/1T9_hqjxoUwP-yaSmFcMZcUD4L5avxnm_hjNxoEFNzdo/edit)
 
 Linkedin | [Survey Poll](https://www.linkedin.com/feed/update/urn:li:activity:7195152237919100928/)
+
+Credit
+source for mock dating site pic [pH7-Social-Dating-CMS](https://github.com/pH7Software/pH7-Social-Dating-CMS)                                                     source for mock social site pic [tailwhip99 / social_media_site](https://github.com/tailwhip99/social_media_site)
