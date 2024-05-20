@@ -5,7 +5,8 @@ Big Query | [Big Query data Cleaning](https://console.cloud.google.com/bigquery?
 Tableau | [Creating Visuals with Tableau](https://public.tableau.com/app/profile/tara.jacobs6035/vizzes)
 
 Sheets | [Cleaning NULL Values , creating data tables](https://docs.google.com/spreadsheets/d/1NjLQrNJZOR_dTdpdu39OpJdioDbSbEiWdp0tJfxfnDs/edit#gid=0)
-         [Security Questions| Problem vs Resolution] (https://docs.google.com/spreadsheets/d/1bI_fXzQEobczLTJ2FkjKFFX6C9GIhGdQf-9CNWDJPLY/edit?usp=sharing)
+
+         [Security Questions, Problem vs Resolution] (https://docs.google.com/spreadsheets/d/1bI_fXzQEobczLTJ2FkjKFFX6C9GIhGdQf-9CNWDJPLY/edit?usp=sharing)
 
 R studio | [Organizing and cleaning data to create a visual code](https://docs.google.com/document/d/1vK3FutdeK1ffyKDGY7ndn6IK2Hi467QE9_S978A1pAU/edit)
 
